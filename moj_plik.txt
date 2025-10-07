@@ -1,0 +1,2 @@
+To jest mój pierwszy plik w Git.
+Druga linia tekstu.
